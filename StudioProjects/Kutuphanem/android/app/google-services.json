@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "715520525868",
+    "project_id": "kutuphanem-4a19c",
+    "storage_bucket": "kutuphanem-4a19c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:715520525868:android:eca0f3f4bf3d6aee16f389",
+        "android_client_info": {
+          "package_name": "com.example.kutuphanem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBn7-gh0N0sf8Dz2Ok-ZZg5zjqmps_y3zc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
